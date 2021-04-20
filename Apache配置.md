@@ -37,5 +37,6 @@ Alias /static D:\project\5GCIDManageSystem\static
     AllowOverride None    
     Options None    
     Require all granted    
-\</Directory>
+\</Directory>  
+ohmygod
 
