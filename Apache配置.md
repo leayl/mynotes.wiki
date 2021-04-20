@@ -38,5 +38,5 @@ Alias /static D:\project\5GCIDManageSystem\static
     Options None    
     Require all granted    
 \</Directory>  
-ohmygod
+
 
