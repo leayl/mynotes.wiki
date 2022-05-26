@@ -1,6 +1,6 @@
 ```
 : Install coverage tool first with following command
-: (venv) C:\> pip install --proxy= --trusted-host st01nbx01 -i https://a.newegg.org/artifactory/api/pypi/newegg-pypi/simple coverage
+: (venv) C:\> pip install --proxy= --trusted-host st01nbx01 -i https://a.xxx/api/pypi/newegg-pypi/simple coverage
 @echo off
 echo Running tests ...
 coverage run --source api -m unittest discover --start-directory test --pattern test_*.py
